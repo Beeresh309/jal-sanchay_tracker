@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jal-Sanchay Tracker</string>
+
+    <string name="title_input">Enter Data</string>
+    <string name="hint_roof_area">Roof Area (sq meters)</string>
+    <string name="hint_rainfall">Rainfall (mm)</string>
+    <string name="hint_tank_capacity">Tank Capacity (Liters)</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="text_saved_today">Water Saved Today: 0 L</string>
+    <string name="title_output">Results</string>
+
+    <string name="text_total_saved">Total Water Saved: 0 L</string>
+    <string name="text_impact_score">Impact: 0 Household Water Days</string>
+    <string name="text_tank_status">Tank Status (0%)</string>
+    <string name="btn_view_report">View Monthly Report</string>
+
+    <string name="title_tips">Did you know?</string>
+    <string name="tip_content">Harvesting 1,000 liters of rainwater can save you up to 10% on your monthly water bill. Keep your gutters clean to ensure maximum water collection!</string>
+    <string name="tip_2">A 100 sq. meter roof can harvest over 2,000 liters of water from just 25mm of rain.</string>
+    <string name="tip_3">Using harvested rainwater for gardening can reduce your fresh water demand by 30%.</string>
+
+    <string name="error_empty_fields">Please fill in all fields.</string>
+</resources>
